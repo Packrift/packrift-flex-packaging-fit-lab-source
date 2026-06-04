@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Packrift Flex Packaging Fit Lab Scenario Corpus",
+  "description": "A public Packrift dataset of ecommerce packaging fit scenarios with calculator assumptions, modeled package recommendations, DIM-weight deltas, utilization, and pilot guardrails.",
+  "url": "https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html",
+  "mainEntityOfPage": "https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html",
+  "datePublished": "2026-05-20",
+  "dateModified": "2026-05-20",
+  "inLanguage": "en-US",
+  "creator": {
+    "@type": "Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "isBasedOn": "https://packrift-flex-packaging-fit-lab.vercel.app/",
+  "usageInfo": "https://packrift-flex-packaging-fit-lab.vercel.app/methods.html",
+  "keywords": [
+    "ecommerce packaging",
+    "dimensional weight",
+    "carton optimization",
+    "poly mailer fit",
+    "packaging procurement",
+    "Packrift"
+  ],
+  "variableMeasured": [
+    "monthly orders",
+    "item dimensions",
+    "current package",
+    "recommended package",
+    "cost per order",
+    "annual impact",
+    "billable weight",
+    "cube utilization",
+    "damage reserve"
+  ],
+  "measurementTechnique": "Deterministic Packrift Flex Packaging Fit Lab screening model",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Scenario index JSON",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/ai/scenario-index.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Scenario index CSV",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-index.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Scenario index JSONL",
+      "encodingFormat": "application/x-ndjson",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-index.jsonl"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Frictionless Data Package descriptor",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/data/flex-fit-lab-datapackage.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Field dictionary",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/data/field-dictionary.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "JSON Schema",
+      "encodingFormat": "application/schema+json",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-schema.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Checksum manifest",
+      "encodingFormat": "text/plain",
+      "contentUrl": "https://packrift-flex-packaging-fit-lab.vercel.app/data/CHECKSUMS.sha256"
+    }
+  ],
+  "size": "108 scenario records"
+}

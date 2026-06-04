@@ -1,0 +1,316 @@
+{
+  "name": "Packrift Flex Packaging Fit Lab Resource Map",
+  "url": "https://packrift-flex-packaging-fit-lab.vercel.app/",
+  "generatedAt": "2026-05-20T00:00:00Z",
+  "publisher": {
+    "name": "Packrift",
+    "url": "https://packrift.com/"
+  },
+  "useBoundary": "Screening model only; validate with carrier invoices, warehouse observation, and support/damage tracking before changing a live package rule.",
+  "primaryPages": [
+    {
+      "title": "Lab",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/",
+      "type": "interactive_tool"
+    },
+    {
+      "title": "Scenario library",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html",
+      "type": "scenario_index"
+    },
+    {
+      "title": "Methods",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/methods.html",
+      "type": "methodology"
+    },
+    {
+      "title": "Procurement notes",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/procurement-notes.html",
+      "type": "procurement_notes"
+    }
+  ],
+  "dataResources": [
+    {
+      "title": "Scenario JSON",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/ai/scenario-index.json",
+      "mediaType": "application/json"
+    },
+    {
+      "title": "Scenario CSV",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-index.csv",
+      "mediaType": "text/csv"
+    },
+    {
+      "title": "Scenario JSONL",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-index.jsonl",
+      "mediaType": "application/x-ndjson"
+    },
+    {
+      "title": "Field dictionary",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/data/field-dictionary.csv",
+      "mediaType": "text/csv"
+    },
+    {
+      "title": "JSON Schema",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-schema.json",
+      "mediaType": "application/schema+json"
+    },
+    {
+      "title": "Data Package",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/data/flex-fit-lab-datapackage.json",
+      "mediaType": "application/json"
+    },
+    {
+      "title": "Dataset JSON-LD",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/ai/dataset.jsonld",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "title": "Checksums",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/data/CHECKSUMS.sha256",
+      "mediaType": "text/plain"
+    },
+    {
+      "title": "Citation metadata",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/CITATION.cff",
+      "mediaType": "text/plain"
+    }
+  ],
+  "scenarioCount": 108,
+  "scenarioFamilies": [
+    {
+      "id": "apparel",
+      "label": "Apparel And Soft Goods",
+      "buyer": "apparel ecommerce teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "cosmetics",
+      "label": "Cosmetics And Beauty Bundles",
+      "buyer": "beauty and personal-care operations teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "books-documents",
+      "label": "Books, Documents, And Flat Goods",
+      "buyer": "book, print, document, and flat-product merchants",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "electronics-accessories",
+      "label": "Electronics Accessories",
+      "buyer": "small electronics and accessory sellers",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "home-goods",
+      "label": "Light Bulky Home Goods",
+      "buyer": "home goods and marketplace merchants",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "industrial-parts",
+      "label": "Replacement And Industrial Parts",
+      "buyer": "replacement-parts distributors and B2B ecommerce teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "subscription-refill",
+      "label": "Subscription Refill Orders",
+      "buyer": "subscription and replenishment teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "marketplace-bundle",
+      "label": "Marketplace Multi-SKU Bundles",
+      "buyer": "marketplace and omnichannel operations teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "supplements",
+      "label": "Health Supplements And Small Bottles",
+      "buyer": "supplement, wellness, and small-bottle ecommerce teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "pet-supplies",
+      "label": "Pet Supply Refills",
+      "buyer": "pet supply and subscription refill operators",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "craft-kits",
+      "label": "Craft And Hobby Kits",
+      "buyer": "craft, hobby, maker, and kit merchants",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "auto-accessories",
+      "label": "Automotive Accessories",
+      "buyer": "automotive accessory and parts ecommerce teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "toys-games",
+      "label": "Toys And Tabletop Games",
+      "buyer": "toy, tabletop, and game sellers",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "jewelry-gifts",
+      "label": "Jewelry And Small Gift Orders",
+      "buyer": "jewelry, gift, and premium small-item merchants",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "office-supplies",
+      "label": "Office Supply Packs",
+      "buyer": "office supply and replenishment ecommerce teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "medical-supplies",
+      "label": "Non-Regulated Medical Supplies",
+      "buyer": "non-regulated medical supply and clinic replenishment teams",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "sports-outdoor",
+      "label": "Sports And Outdoor Soft Goods",
+      "buyer": "sports, outdoor, and soft accessory merchants",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-zone-8-dim.html"
+      ]
+    },
+    {
+      "id": "food-dry-goods",
+      "label": "Dry Food And Pantry Multipacks",
+      "buyer": "dry food, pantry, and shelf-stable CPG sellers",
+      "scenarioUrls": [
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-single-unit.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-two-pack.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-high-volume.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-fragility-check.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-returns-ready.html",
+        "https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-zone-8-dim.html"
+      ]
+    }
+  ]
+}

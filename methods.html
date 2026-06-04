@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift Flex Packaging Fit Methods</title>
+  <meta name="description" content="Method notes for the Packrift Flex Packaging Fit Lab covering utilization, dimensional weight, labor, materials, and damage reserve assumptions.">
+  <link rel="canonical" href="https://packrift-flex-packaging-fit-lab.vercel.app/methods.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://packrift.com/" aria-label="Packrift home"><span class="brand-mark" aria-hidden="true">P</span><span>Packrift</span></a>
+      <nav class="site-nav" aria-label="Fit Lab resources">
+        <a href="/">Lab</a>
+        <a href="/scenario-library.html">Scenarios</a>
+        <a href="/methods.html">Methods</a>
+        <a href="/procurement-notes.html">Procurement Notes</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap resource-shell">
+    <section class="resource-hero">
+      <p class="eyebrow">Methodology</p>
+      <h1>How The Fit Lab Scores A Package</h1>
+      <p>The calculator compares package candidates on cube utilization, billable weight, material cost, pack labor, void fill, and expected damage reserve. It is designed for screening packaging changes before a live carrier or warehouse pilot.</p>
+    </section>
+    <section class="resource-grid" aria-label="Method notes">
+      <article class="resource-card"><strong>Utilization</strong><h2>Internal cube used</h2><p>The lab estimates product cube against package cube after allowing room for padding, folding, and order variability. Very low utilization flags avoidable void and DIM exposure.</p></article>
+      <article class="resource-card"><strong>DIM weight</strong><h2>Carrier billing proxy</h2><p>Dimensional weight is estimated as length x width x height divided by the selected DIM divisor, then compared with actual packed weight.</p></article>
+      <article class="resource-card"><strong>Material</strong><h2>Landed packaging cost</h2><p>Material cost should include the package, seals, inserts, labels if separately stocked, and normal waste. It should not include one-off prototype pricing.</p></article>
+      <article class="resource-card"><strong>Labor</strong><h2>Pack-time estimate</h2><p>Labor converts seconds per order into a per-order cost using the selected hourly rate. The biggest gains usually come from removing folding, taping, and void-fill steps.</p></article>
+      <article class="resource-card"><strong>Damage reserve</strong><h2>Expected replacement cost</h2><p>Damage reserve is directional: damage rate multiplied by expected order replacement/support cost. It keeps fragile-pack decisions from being judged on material cost alone.</p></article>
+      <article class="resource-card"><strong>Decision rule</strong><h2>Cheapest safe candidate</h2><p>The recommendation favors the lowest estimated total cost that still satisfies fit and damage constraints. It should be validated with a controlled pick-pack-ship pilot.</p></article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Packrift Flex Packaging Fit Lab</span><a href="https://packrift.com/">packrift.com</a></div></footer>
+</body>
+</html>

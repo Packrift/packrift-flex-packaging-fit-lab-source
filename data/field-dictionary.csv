@@ -1,0 +1,27 @@
+name,type,description
+slug,string,Stable scenario slug used in HTML and data URLs.
+title,string,Human-readable scenario title.
+segment,string,Ecommerce packaging segment represented by the scenario.
+variant,string,Decision lens applied to the segment.
+buyer,string,Likely operator or buyer role for the scenario.
+intent,string,Decision question the scenario is intended to screen.
+monthly_orders,integer,Modeled monthly order count.
+order_quantity,integer,Units in the modeled order.
+item_length_in,number,Modeled item length in inches.
+item_width_in,number,Modeled item width in inches.
+item_height_in,number,Modeled item height in inches after variant adjustment.
+item_weight_lb,number,Modeled item weight in pounds per unit.
+current_package,string,Current packaging baseline label.
+recommended_package,string,Package model selected by the screening calculation.
+current_cost_per_order_usd,number,Modeled cost per order for the current package.
+recommended_cost_per_order_usd,number,Modeled cost per order for the recommended package.
+annual_impact_usd,number,Annualized modeled savings or added cost versus the current package.
+current_billable_weight_lb,number,Modeled billable weight for the current package.
+recommended_billable_weight_lb,number,Modeled billable weight for the recommended package.
+billable_weight_delta_lb,number,Recommended billable weight minus current billable weight.
+current_utilization,number,Modeled occupied volume divided by current package cube.
+recommended_utilization,number,Modeled occupied volume divided by recommended package cube.
+damage_rate_delta_points,number,Recommended damage-rate reserve minus current damage-rate reserve in percentage points.
+recommendation_status,string,Short guardrail or reason attached to the recommendation.
+scenario_url,string,Canonical public HTML page for the scenario.
+calculator_url,string,Live calculator URL with scenario assumptions encoded in query parameters.

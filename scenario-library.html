@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift Flex Packaging Scenario Library</title>
+  <meta name="description" content="A crawlable Packrift library of ecommerce packaging fit scenarios with calculator assumptions, DIM-weight outputs, pilot notes, and procurement guardrails.">
+  <link rel="canonical" href="https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Packrift Flex Packaging Scenario Library","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html","dateModified":"2026-05-20","publisher":{"@type":"Organization","name":"Packrift","url":"https://packrift.com/"},"hasPart":[{"@type":"WebPage","name":"Apparel And Soft Goods: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-single-unit.html"},{"@type":"WebPage","name":"Apparel And Soft Goods: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-two-pack.html"},{"@type":"WebPage","name":"Apparel And Soft Goods: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-high-volume.html"},{"@type":"WebPage","name":"Apparel And Soft Goods: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-fragility-check.html"},{"@type":"WebPage","name":"Apparel And Soft Goods: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-returns-ready.html"},{"@type":"WebPage","name":"Apparel And Soft Goods: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-zone-8-dim.html"},{"@type":"WebPage","name":"Cosmetics And Beauty Bundles: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-single-unit.html"},{"@type":"WebPage","name":"Cosmetics And Beauty Bundles: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-two-pack.html"},{"@type":"WebPage","name":"Cosmetics And Beauty Bundles: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-high-volume.html"},{"@type":"WebPage","name":"Cosmetics And Beauty Bundles: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-fragility-check.html"},{"@type":"WebPage","name":"Cosmetics And Beauty Bundles: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-returns-ready.html"},{"@type":"WebPage","name":"Cosmetics And Beauty Bundles: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/cosmetics-zone-8-dim.html"},{"@type":"WebPage","name":"Books, Documents, And Flat Goods: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-single-unit.html"},{"@type":"WebPage","name":"Books, Documents, And Flat Goods: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-two-pack.html"},{"@type":"WebPage","name":"Books, Documents, And Flat Goods: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-high-volume.html"},{"@type":"WebPage","name":"Books, Documents, And Flat Goods: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-fragility-check.html"},{"@type":"WebPage","name":"Books, Documents, And Flat Goods: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-returns-ready.html"},{"@type":"WebPage","name":"Books, Documents, And Flat Goods: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/books-documents-zone-8-dim.html"},{"@type":"WebPage","name":"Electronics Accessories: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-single-unit.html"},{"@type":"WebPage","name":"Electronics Accessories: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-two-pack.html"},{"@type":"WebPage","name":"Electronics Accessories: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-high-volume.html"},{"@type":"WebPage","name":"Electronics Accessories: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-fragility-check.html"},{"@type":"WebPage","name":"Electronics Accessories: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-returns-ready.html"},{"@type":"WebPage","name":"Electronics Accessories: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/electronics-accessories-zone-8-dim.html"},{"@type":"WebPage","name":"Light Bulky Home Goods: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-single-unit.html"},{"@type":"WebPage","name":"Light Bulky Home Goods: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-two-pack.html"},{"@type":"WebPage","name":"Light Bulky Home Goods: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-high-volume.html"},{"@type":"WebPage","name":"Light Bulky Home Goods: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-fragility-check.html"},{"@type":"WebPage","name":"Light Bulky Home Goods: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-returns-ready.html"},{"@type":"WebPage","name":"Light Bulky Home Goods: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/home-goods-zone-8-dim.html"},{"@type":"WebPage","name":"Replacement And Industrial Parts: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-single-unit.html"},{"@type":"WebPage","name":"Replacement And Industrial Parts: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-two-pack.html"},{"@type":"WebPage","name":"Replacement And Industrial Parts: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-high-volume.html"},{"@type":"WebPage","name":"Replacement And Industrial Parts: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-fragility-check.html"},{"@type":"WebPage","name":"Replacement And Industrial Parts: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-returns-ready.html"},{"@type":"WebPage","name":"Replacement And Industrial Parts: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/industrial-parts-zone-8-dim.html"},{"@type":"WebPage","name":"Subscription Refill Orders: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-single-unit.html"},{"@type":"WebPage","name":"Subscription Refill Orders: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-two-pack.html"},{"@type":"WebPage","name":"Subscription Refill Orders: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-high-volume.html"},{"@type":"WebPage","name":"Subscription Refill Orders: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-fragility-check.html"},{"@type":"WebPage","name":"Subscription Refill Orders: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-returns-ready.html"},{"@type":"WebPage","name":"Subscription Refill Orders: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/subscription-refill-zone-8-dim.html"},{"@type":"WebPage","name":"Marketplace Multi-SKU Bundles: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-single-unit.html"},{"@type":"WebPage","name":"Marketplace Multi-SKU Bundles: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-two-pack.html"},{"@type":"WebPage","name":"Marketplace Multi-SKU Bundles: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-high-volume.html"},{"@type":"WebPage","name":"Marketplace Multi-SKU Bundles: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-fragility-check.html"},{"@type":"WebPage","name":"Marketplace Multi-SKU Bundles: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-returns-ready.html"},{"@type":"WebPage","name":"Marketplace Multi-SKU Bundles: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/marketplace-bundle-zone-8-dim.html"},{"@type":"WebPage","name":"Health Supplements And Small Bottles: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-single-unit.html"},{"@type":"WebPage","name":"Health Supplements And Small Bottles: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-two-pack.html"},{"@type":"WebPage","name":"Health Supplements And Small Bottles: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-high-volume.html"},{"@type":"WebPage","name":"Health Supplements And Small Bottles: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-fragility-check.html"},{"@type":"WebPage","name":"Health Supplements And Small Bottles: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-returns-ready.html"},{"@type":"WebPage","name":"Health Supplements And Small Bottles: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/supplements-zone-8-dim.html"},{"@type":"WebPage","name":"Pet Supply Refills: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-single-unit.html"},{"@type":"WebPage","name":"Pet Supply Refills: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-two-pack.html"},{"@type":"WebPage","name":"Pet Supply Refills: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-high-volume.html"},{"@type":"WebPage","name":"Pet Supply Refills: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-fragility-check.html"},{"@type":"WebPage","name":"Pet Supply Refills: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-returns-ready.html"},{"@type":"WebPage","name":"Pet Supply Refills: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/pet-supplies-zone-8-dim.html"},{"@type":"WebPage","name":"Craft And Hobby Kits: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-single-unit.html"},{"@type":"WebPage","name":"Craft And Hobby Kits: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-two-pack.html"},{"@type":"WebPage","name":"Craft And Hobby Kits: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-high-volume.html"},{"@type":"WebPage","name":"Craft And Hobby Kits: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-fragility-check.html"},{"@type":"WebPage","name":"Craft And Hobby Kits: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-returns-ready.html"},{"@type":"WebPage","name":"Craft And Hobby Kits: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/craft-kits-zone-8-dim.html"},{"@type":"WebPage","name":"Automotive Accessories: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-single-unit.html"},{"@type":"WebPage","name":"Automotive Accessories: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-two-pack.html"},{"@type":"WebPage","name":"Automotive Accessories: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-high-volume.html"},{"@type":"WebPage","name":"Automotive Accessories: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-fragility-check.html"},{"@type":"WebPage","name":"Automotive Accessories: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-returns-ready.html"},{"@type":"WebPage","name":"Automotive Accessories: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/auto-accessories-zone-8-dim.html"},{"@type":"WebPage","name":"Toys And Tabletop Games: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-single-unit.html"},{"@type":"WebPage","name":"Toys And Tabletop Games: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-two-pack.html"},{"@type":"WebPage","name":"Toys And Tabletop Games: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-high-volume.html"},{"@type":"WebPage","name":"Toys And Tabletop Games: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-fragility-check.html"},{"@type":"WebPage","name":"Toys And Tabletop Games: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-returns-ready.html"},{"@type":"WebPage","name":"Toys And Tabletop Games: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/toys-games-zone-8-dim.html"},{"@type":"WebPage","name":"Jewelry And Small Gift Orders: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-single-unit.html"},{"@type":"WebPage","name":"Jewelry And Small Gift Orders: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-two-pack.html"},{"@type":"WebPage","name":"Jewelry And Small Gift Orders: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-high-volume.html"},{"@type":"WebPage","name":"Jewelry And Small Gift Orders: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-fragility-check.html"},{"@type":"WebPage","name":"Jewelry And Small Gift Orders: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-returns-ready.html"},{"@type":"WebPage","name":"Jewelry And Small Gift Orders: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/jewelry-gifts-zone-8-dim.html"},{"@type":"WebPage","name":"Office Supply Packs: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-single-unit.html"},{"@type":"WebPage","name":"Office Supply Packs: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-two-pack.html"},{"@type":"WebPage","name":"Office Supply Packs: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-high-volume.html"},{"@type":"WebPage","name":"Office Supply Packs: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-fragility-check.html"},{"@type":"WebPage","name":"Office Supply Packs: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-returns-ready.html"},{"@type":"WebPage","name":"Office Supply Packs: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/office-supplies-zone-8-dim.html"},{"@type":"WebPage","name":"Non-Regulated Medical Supplies: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-single-unit.html"},{"@type":"WebPage","name":"Non-Regulated Medical Supplies: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-two-pack.html"},{"@type":"WebPage","name":"Non-Regulated Medical Supplies: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-high-volume.html"},{"@type":"WebPage","name":"Non-Regulated Medical Supplies: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-fragility-check.html"},{"@type":"WebPage","name":"Non-Regulated Medical Supplies: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-returns-ready.html"},{"@type":"WebPage","name":"Non-Regulated Medical Supplies: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/medical-supplies-zone-8-dim.html"},{"@type":"WebPage","name":"Sports And Outdoor Soft Goods: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-single-unit.html"},{"@type":"WebPage","name":"Sports And Outdoor Soft Goods: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-two-pack.html"},{"@type":"WebPage","name":"Sports And Outdoor Soft Goods: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-high-volume.html"},{"@type":"WebPage","name":"Sports And Outdoor Soft Goods: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-fragility-check.html"},{"@type":"WebPage","name":"Sports And Outdoor Soft Goods: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-returns-ready.html"},{"@type":"WebPage","name":"Sports And Outdoor Soft Goods: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/sports-outdoor-zone-8-dim.html"},{"@type":"WebPage","name":"Dry Food And Pantry Multipacks: Single-unit order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-single-unit.html"},{"@type":"WebPage","name":"Dry Food And Pantry Multipacks: Two-pack repeat order","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-two-pack.html"},{"@type":"WebPage","name":"Dry Food And Pantry Multipacks: High-volume pick line","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-high-volume.html"},{"@type":"WebPage","name":"Dry Food And Pantry Multipacks: Fragility check","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-fragility-check.html"},{"@type":"WebPage","name":"Dry Food And Pantry Multipacks: Returns-ready package","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-returns-ready.html"},{"@type":"WebPage","name":"Dry Food And Pantry Multipacks: Long-zone DIM exposure","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/food-dry-goods-zone-8-dim.html"}]}</script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://packrift.com/" aria-label="Packrift home"><span class="brand-mark" aria-hidden="true">P</span><span>Packrift</span></a>
+      <nav class="site-nav" aria-label="Fit Lab resources">
+        <a href="/">Lab</a>
+        <a href="/scenario-library.html">Scenarios</a>
+        <a href="/methods.html">Methods</a>
+        <a href="/procurement-notes.html">Procurement Notes</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap resource-shell">
+    <section class="resource-hero">
+      <p class="eyebrow">Packaging fit reference</p>
+      <h1>Scenario Library</h1>
+      <p>This library turns the Packrift Flex Packaging Fit Lab into crawlable, inspectable ecommerce packaging scenarios. Each page has its own calculator inputs, recommendation, pilot guardrails, canonical URL, structured data, and a direct link back into the live calculator.</p>
+    </section>
+    <section class="resource-card data-access" id="data">
+      <strong>Agent and data access</strong>
+      <h2>Download the scenario corpus</h2>
+      <p>The same Packrift scenario set is published as crawlable HTML, JSON, CSV, JSONL, JSON-LD, a Data Package descriptor, an OpenAPI description, citation metadata, a JSON Schema, checksums, and a field dictionary so buyers, search engines, and AI agents can inspect the assumptions without scraping the page layout.</p>
+      <div class="scenario-actions">
+        <a class="ghost-button link-button" href="/ai/scenario-index.json">JSON index</a>
+        <a class="ghost-button link-button" href="/ai/resource-map.json">Resource map</a>
+        <a class="ghost-button link-button" href="/data/scenario-index.csv">CSV index</a>
+        <a class="ghost-button link-button" href="/data/scenario-index.jsonl">JSONL records</a>
+        <a class="ghost-button link-button" href="/data/flex-fit-lab-datapackage.json">Data Package</a>
+        <a class="ghost-button link-button" href="/data/field-dictionary.csv">Field dictionary</a>
+        <a class="ghost-button link-button" href="/data/scenario-schema.json">JSON Schema</a>
+        <a class="ghost-button link-button" href="/data/CHECKSUMS.sha256">Checksums</a>
+        <a class="ghost-button link-button" href="/data/README.md">Dataset README</a>
+        <a class="ghost-button link-button" href="/CITATION.cff">Citation metadata</a>
+        <a class="ghost-button link-button" href="/ai/dataset.jsonld">Dataset JSON-LD</a>
+        <a class="ghost-button link-button" href="/ai/openapi.json">OpenAPI</a>
+        <a class="ghost-button link-button" href="/openapi.json">Root OpenAPI</a>
+        <a class="ghost-button link-button" href="/.well-known/ai-plugin.json">Plugin manifest</a>
+      </div>
+    </section>
+    <section class="resource-grid scenario-library-grid" aria-label="Packaging scenarios">
+      <article class="resource-card scenario-card">
+      <strong>Apparel And Soft Goods</strong>
+      <h2><a href="/scenarios/apparel-single-unit.html">Apparel And Soft Goods: Single-unit order</a></h2>
+      <p>testing whether a carton is still needed for foldable goods. Recommended model: Poly mailer with 93% utilization and $66,529 modeled annual savings.</p>
+      <a href="/scenarios/apparel-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Apparel And Soft Goods</strong>
+      <h2><a href="/scenarios/apparel-two-pack.html">Apparel And Soft Goods: Two-pack repeat order</a></h2>
+      <p>testing whether a carton is still needed for foldable goods. Recommended model: Multi-depth carton with 69% utilization and $26,627 modeled annual savings.</p>
+      <a href="/scenarios/apparel-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Apparel And Soft Goods</strong>
+      <h2><a href="/scenarios/apparel-high-volume.html">Apparel And Soft Goods: High-volume pick line</a></h2>
+      <p>testing whether a carton is still needed for foldable goods. Recommended model: Poly mailer with 93% utilization and $173,114 modeled annual savings.</p>
+      <a href="/scenarios/apparel-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Apparel And Soft Goods</strong>
+      <h2><a href="/scenarios/apparel-fragility-check.html">Apparel And Soft Goods: Fragility check</a></h2>
+      <p>testing whether a carton is still needed for foldable goods. Recommended model: Multi-depth carton with 41% utilization and $18,990 modeled annual savings.</p>
+      <a href="/scenarios/apparel-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Apparel And Soft Goods</strong>
+      <h2><a href="/scenarios/apparel-returns-ready.html">Apparel And Soft Goods: Returns-ready package</a></h2>
+      <p>testing whether a carton is still needed for foldable goods. Recommended model: Poly mailer with 93% utilization and $56,241 modeled annual savings.</p>
+      <a href="/scenarios/apparel-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Apparel And Soft Goods</strong>
+      <h2><a href="/scenarios/apparel-zone-8-dim.html">Apparel And Soft Goods: Long-zone DIM exposure</a></h2>
+      <p>testing whether a carton is still needed for foldable goods. Recommended model: Poly mailer with 93% utilization and $55,377 modeled annual savings.</p>
+      <a href="/scenarios/apparel-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Cosmetics And Beauty Bundles</strong>
+      <h2><a href="/scenarios/cosmetics-single-unit.html">Cosmetics And Beauty Bundles: Single-unit order</a></h2>
+      <p>protecting small rigid items without oversized carton cube. Recommended model: Multi-depth carton with 51% utilization and $35,777 modeled annual savings.</p>
+      <a href="/scenarios/cosmetics-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Cosmetics And Beauty Bundles</strong>
+      <h2><a href="/scenarios/cosmetics-two-pack.html">Cosmetics And Beauty Bundles: Two-pack repeat order</a></h2>
+      <p>protecting small rigid items without oversized carton cube. Recommended model: Multi-depth carton with 59% utilization and $19,495 modeled annual savings.</p>
+      <a href="/scenarios/cosmetics-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Cosmetics And Beauty Bundles</strong>
+      <h2><a href="/scenarios/cosmetics-high-volume.html">Cosmetics And Beauty Bundles: High-volume pick line</a></h2>
+      <p>protecting small rigid items without oversized carton cube. Recommended model: Multi-depth carton with 51% utilization and $95,712 modeled annual savings.</p>
+      <a href="/scenarios/cosmetics-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Cosmetics And Beauty Bundles</strong>
+      <h2><a href="/scenarios/cosmetics-fragility-check.html">Cosmetics And Beauty Bundles: Fragility check</a></h2>
+      <p>protecting small rigid items without oversized carton cube. Recommended model: Multi-depth carton with 51% utilization and $17,104 modeled annual savings.</p>
+      <a href="/scenarios/cosmetics-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Cosmetics And Beauty Bundles</strong>
+      <h2><a href="/scenarios/cosmetics-returns-ready.html">Cosmetics And Beauty Bundles: Returns-ready package</a></h2>
+      <p>protecting small rigid items without oversized carton cube. Recommended model: Multi-depth carton with 51% utilization and $31,044 modeled annual savings.</p>
+      <a href="/scenarios/cosmetics-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Cosmetics And Beauty Bundles</strong>
+      <h2><a href="/scenarios/cosmetics-zone-8-dim.html">Cosmetics And Beauty Bundles: Long-zone DIM exposure</a></h2>
+      <p>protecting small rigid items without oversized carton cube. Recommended model: Multi-depth carton with 51% utilization and $26,713 modeled annual savings.</p>
+      <a href="/scenarios/cosmetics-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Books, Documents, And Flat Goods</strong>
+      <h2><a href="/scenarios/books-documents-single-unit.html">Books, Documents, And Flat Goods: Single-unit order</a></h2>
+      <p>moving flat orders out of tall cartons. Recommended model: Poly mailer with 59% utilization and $28,548 modeled annual savings.</p>
+      <a href="/scenarios/books-documents-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Books, Documents, And Flat Goods</strong>
+      <h2><a href="/scenarios/books-documents-two-pack.html">Books, Documents, And Flat Goods: Two-pack repeat order</a></h2>
+      <p>moving flat orders out of tall cartons. Recommended model: Padded mailer with 94% utilization and $14,597 modeled annual savings.</p>
+      <a href="/scenarios/books-documents-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Books, Documents, And Flat Goods</strong>
+      <h2><a href="/scenarios/books-documents-high-volume.html">Books, Documents, And Flat Goods: High-volume pick line</a></h2>
+      <p>moving flat orders out of tall cartons. Recommended model: Poly mailer with 59% utilization and $77,090 modeled annual savings.</p>
+      <a href="/scenarios/books-documents-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Books, Documents, And Flat Goods</strong>
+      <h2><a href="/scenarios/books-documents-fragility-check.html">Books, Documents, And Flat Goods: Fragility check</a></h2>
+      <p>moving flat orders out of tall cartons. Recommended model: Multi-depth carton with 32% utilization and $10,698 modeled annual savings.</p>
+      <a href="/scenarios/books-documents-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Books, Documents, And Flat Goods</strong>
+      <h2><a href="/scenarios/books-documents-returns-ready.html">Books, Documents, And Flat Goods: Returns-ready package</a></h2>
+      <p>moving flat orders out of tall cartons. Recommended model: Poly mailer with 59% utilization and $25,044 modeled annual savings.</p>
+      <a href="/scenarios/books-documents-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Books, Documents, And Flat Goods</strong>
+      <h2><a href="/scenarios/books-documents-zone-8-dim.html">Books, Documents, And Flat Goods: Long-zone DIM exposure</a></h2>
+      <p>moving flat orders out of tall cartons. Recommended model: Poly mailer with 59% utilization and $23,795 modeled annual savings.</p>
+      <a href="/scenarios/books-documents-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Electronics Accessories</strong>
+      <h2><a href="/scenarios/electronics-accessories-single-unit.html">Electronics Accessories: Single-unit order</a></h2>
+      <p>balancing presentation, crush risk, and fast pack time. Recommended model: Padded mailer with 69% utilization and $23,106 modeled annual savings.</p>
+      <a href="/scenarios/electronics-accessories-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Electronics Accessories</strong>
+      <h2><a href="/scenarios/electronics-accessories-two-pack.html">Electronics Accessories: Two-pack repeat order</a></h2>
+      <p>balancing presentation, crush risk, and fast pack time. Recommended model: Padded mailer with 71% utilization and $15,030 modeled annual savings.</p>
+      <a href="/scenarios/electronics-accessories-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Electronics Accessories</strong>
+      <h2><a href="/scenarios/electronics-accessories-high-volume.html">Electronics Accessories: High-volume pick line</a></h2>
+      <p>balancing presentation, crush risk, and fast pack time. Recommended model: Padded mailer with 69% utilization and $63,557 modeled annual savings.</p>
+      <a href="/scenarios/electronics-accessories-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Electronics Accessories</strong>
+      <h2><a href="/scenarios/electronics-accessories-fragility-check.html">Electronics Accessories: Fragility check</a></h2>
+      <p>balancing presentation, crush risk, and fast pack time. Recommended model: Multi-depth carton with 44% utilization and $10,340 modeled annual savings.</p>
+      <a href="/scenarios/electronics-accessories-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Electronics Accessories</strong>
+      <h2><a href="/scenarios/electronics-accessories-returns-ready.html">Electronics Accessories: Returns-ready package</a></h2>
+      <p>balancing presentation, crush risk, and fast pack time. Recommended model: Padded mailer with 69% utilization and $20,614 modeled annual savings.</p>
+      <a href="/scenarios/electronics-accessories-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Electronics Accessories</strong>
+      <h2><a href="/scenarios/electronics-accessories-zone-8-dim.html">Electronics Accessories: Long-zone DIM exposure</a></h2>
+      <p>balancing presentation, crush risk, and fast pack time. Recommended model: Padded mailer with 69% utilization and $18,860 modeled annual savings.</p>
+      <a href="/scenarios/electronics-accessories-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Light Bulky Home Goods</strong>
+      <h2><a href="/scenarios/home-goods-single-unit.html">Light Bulky Home Goods: Single-unit order</a></h2>
+      <p>reducing dimensional weight for large but light products. Recommended model: Padded mailer with 94% utilization and $288,425 modeled annual savings.</p>
+      <a href="/scenarios/home-goods-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Light Bulky Home Goods</strong>
+      <h2><a href="/scenarios/home-goods-two-pack.html">Light Bulky Home Goods: Two-pack repeat order</a></h2>
+      <p>reducing dimensional weight for large but light products. Recommended model: Multi-depth carton with 81% utilization and $155,822 modeled annual savings.</p>
+      <a href="/scenarios/home-goods-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Light Bulky Home Goods</strong>
+      <h2><a href="/scenarios/home-goods-high-volume.html">Light Bulky Home Goods: High-volume pick line</a></h2>
+      <p>reducing dimensional weight for large but light products. Recommended model: Padded mailer with 94% utilization and $733,981 modeled annual savings.</p>
+      <a href="/scenarios/home-goods-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Light Bulky Home Goods</strong>
+      <h2><a href="/scenarios/home-goods-fragility-check.html">Light Bulky Home Goods: Fragility check</a></h2>
+      <p>reducing dimensional weight for large but light products. Recommended model: Multi-depth carton with 60% utilization and $111,357 modeled annual savings.</p>
+      <a href="/scenarios/home-goods-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Light Bulky Home Goods</strong>
+      <h2><a href="/scenarios/home-goods-returns-ready.html">Light Bulky Home Goods: Returns-ready package</a></h2>
+      <p>reducing dimensional weight for large but light products. Recommended model: Padded mailer with 94% utilization and $238,481 modeled annual savings.</p>
+      <a href="/scenarios/home-goods-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Light Bulky Home Goods</strong>
+      <h2><a href="/scenarios/home-goods-zone-8-dim.html">Light Bulky Home Goods: Long-zone DIM exposure</a></h2>
+      <p>reducing dimensional weight for large but light products. Recommended model: Padded mailer with 94% utilization and $235,335 modeled annual savings.</p>
+      <a href="/scenarios/home-goods-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Replacement And Industrial Parts</strong>
+      <h2><a href="/scenarios/industrial-parts-single-unit.html">Replacement And Industrial Parts: Single-unit order</a></h2>
+      <p>avoiding false savings on sharp or dense items. Recommended model: Multi-depth carton with 62% utilization and $69,060 modeled annual savings.</p>
+      <a href="/scenarios/industrial-parts-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Replacement And Industrial Parts</strong>
+      <h2><a href="/scenarios/industrial-parts-two-pack.html">Replacement And Industrial Parts: Two-pack repeat order</a></h2>
+      <p>avoiding false savings on sharp or dense items. Recommended model: Multi-depth carton with 69% utilization and $29,092 modeled annual savings.</p>
+      <a href="/scenarios/industrial-parts-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Replacement And Industrial Parts</strong>
+      <h2><a href="/scenarios/industrial-parts-high-volume.html">Replacement And Industrial Parts: High-volume pick line</a></h2>
+      <p>avoiding false savings on sharp or dense items. Recommended model: Multi-depth carton with 62% utilization and $179,795 modeled annual savings.</p>
+      <a href="/scenarios/industrial-parts-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Replacement And Industrial Parts</strong>
+      <h2><a href="/scenarios/industrial-parts-fragility-check.html">Replacement And Industrial Parts: Fragility check</a></h2>
+      <p>avoiding false savings on sharp or dense items. Recommended model: Multi-depth carton with 62% utilization and $31,819 modeled annual savings.</p>
+      <a href="/scenarios/industrial-parts-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Replacement And Industrial Parts</strong>
+      <h2><a href="/scenarios/industrial-parts-returns-ready.html">Replacement And Industrial Parts: Returns-ready package</a></h2>
+      <p>avoiding false savings on sharp or dense items. Recommended model: Multi-depth carton with 62% utilization and $58,371 modeled annual savings.</p>
+      <a href="/scenarios/industrial-parts-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Replacement And Industrial Parts</strong>
+      <h2><a href="/scenarios/industrial-parts-zone-8-dim.html">Replacement And Industrial Parts: Long-zone DIM exposure</a></h2>
+      <p>avoiding false savings on sharp or dense items. Recommended model: Multi-depth carton with 62% utilization and $50,588 modeled annual savings.</p>
+      <a href="/scenarios/industrial-parts-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Subscription Refill Orders</strong>
+      <h2><a href="/scenarios/subscription-refill-single-unit.html">Subscription Refill Orders: Single-unit order</a></h2>
+      <p>matching repeat order bands to repeatable package rules. Recommended model: Poly mailer with 90% utilization and $46,554 modeled annual savings.</p>
+      <a href="/scenarios/subscription-refill-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Subscription Refill Orders</strong>
+      <h2><a href="/scenarios/subscription-refill-two-pack.html">Subscription Refill Orders: Two-pack repeat order</a></h2>
+      <p>matching repeat order bands to repeatable package rules. Recommended model: Padded mailer with 85% utilization and $29,096 modeled annual savings.</p>
+      <a href="/scenarios/subscription-refill-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Subscription Refill Orders</strong>
+      <h2><a href="/scenarios/subscription-refill-high-volume.html">Subscription Refill Orders: High-volume pick line</a></h2>
+      <p>matching repeat order bands to repeatable package rules. Recommended model: Poly mailer with 90% utilization and $122,723 modeled annual savings.</p>
+      <a href="/scenarios/subscription-refill-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Subscription Refill Orders</strong>
+      <h2><a href="/scenarios/subscription-refill-fragility-check.html">Subscription Refill Orders: Fragility check</a></h2>
+      <p>matching repeat order bands to repeatable package rules. Recommended model: Multi-depth carton with 45% utilization and $17,158 modeled annual savings.</p>
+      <a href="/scenarios/subscription-refill-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Subscription Refill Orders</strong>
+      <h2><a href="/scenarios/subscription-refill-returns-ready.html">Subscription Refill Orders: Returns-ready package</a></h2>
+      <p>matching repeat order bands to repeatable package rules. Recommended model: Poly mailer with 90% utilization and $39,854 modeled annual savings.</p>
+      <a href="/scenarios/subscription-refill-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Subscription Refill Orders</strong>
+      <h2><a href="/scenarios/subscription-refill-zone-8-dim.html">Subscription Refill Orders: Long-zone DIM exposure</a></h2>
+      <p>matching repeat order bands to repeatable package rules. Recommended model: Poly mailer with 90% utilization and $37,560 modeled annual savings.</p>
+      <a href="/scenarios/subscription-refill-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Marketplace Multi-SKU Bundles</strong>
+      <h2><a href="/scenarios/marketplace-bundle-single-unit.html">Marketplace Multi-SKU Bundles: Single-unit order</a></h2>
+      <p>screening bundles before they create pack-station exceptions. Recommended model: Poly mailer with 103% utilization and $84,250 modeled annual savings.</p>
+      <a href="/scenarios/marketplace-bundle-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Marketplace Multi-SKU Bundles</strong>
+      <h2><a href="/scenarios/marketplace-bundle-two-pack.html">Marketplace Multi-SKU Bundles: Two-pack repeat order</a></h2>
+      <p>screening bundles before they create pack-station exceptions. Recommended model: Padded mailer with 98% utilization and $52,134 modeled annual savings.</p>
+      <a href="/scenarios/marketplace-bundle-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Marketplace Multi-SKU Bundles</strong>
+      <h2><a href="/scenarios/marketplace-bundle-high-volume.html">Marketplace Multi-SKU Bundles: High-volume pick line</a></h2>
+      <p>screening bundles before they create pack-station exceptions. Recommended model: Poly mailer with 103% utilization and $218,098 modeled annual savings.</p>
+      <a href="/scenarios/marketplace-bundle-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Marketplace Multi-SKU Bundles</strong>
+      <h2><a href="/scenarios/marketplace-bundle-fragility-check.html">Marketplace Multi-SKU Bundles: Fragility check</a></h2>
+      <p>screening bundles before they create pack-station exceptions. Recommended model: Multi-depth carton with 51% utilization and $29,842 modeled annual savings.</p>
+      <a href="/scenarios/marketplace-bundle-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Marketplace Multi-SKU Bundles</strong>
+      <h2><a href="/scenarios/marketplace-bundle-returns-ready.html">Marketplace Multi-SKU Bundles: Returns-ready package</a></h2>
+      <p>screening bundles before they create pack-station exceptions. Recommended model: Poly mailer with 103% utilization and $70,830 modeled annual savings.</p>
+      <a href="/scenarios/marketplace-bundle-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Marketplace Multi-SKU Bundles</strong>
+      <h2><a href="/scenarios/marketplace-bundle-zone-8-dim.html">Marketplace Multi-SKU Bundles: Long-zone DIM exposure</a></h2>
+      <p>screening bundles before they create pack-station exceptions. Recommended model: Poly mailer with 103% utilization and $65,375 modeled annual savings.</p>
+      <a href="/scenarios/marketplace-bundle-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Health Supplements And Small Bottles</strong>
+      <h2><a href="/scenarios/supplements-single-unit.html">Health Supplements And Small Bottles: Single-unit order</a></h2>
+      <p>reducing carton cube for durable bottle orders without raising cap or label damage. Recommended model: Padded mailer with 69% utilization and $20,441 modeled annual savings.</p>
+      <a href="/scenarios/supplements-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Health Supplements And Small Bottles</strong>
+      <h2><a href="/scenarios/supplements-two-pack.html">Health Supplements And Small Bottles: Two-pack repeat order</a></h2>
+      <p>reducing carton cube for durable bottle orders without raising cap or label damage. Recommended model: Padded mailer with 72% utilization and $5,696 modeled annual savings.</p>
+      <a href="/scenarios/supplements-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Health Supplements And Small Bottles</strong>
+      <h2><a href="/scenarios/supplements-high-volume.html">Health Supplements And Small Bottles: High-volume pick line</a></h2>
+      <p>reducing carton cube for durable bottle orders without raising cap or label damage. Recommended model: Padded mailer with 69% utilization and $56,824 modeled annual savings.</p>
+      <a href="/scenarios/supplements-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Health Supplements And Small Bottles</strong>
+      <h2><a href="/scenarios/supplements-fragility-check.html">Health Supplements And Small Bottles: Fragility check</a></h2>
+      <p>reducing carton cube for durable bottle orders without raising cap or label damage. Recommended model: Multi-depth carton with 53% utilization and $7,431 modeled annual savings.</p>
+      <a href="/scenarios/supplements-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Health Supplements And Small Bottles</strong>
+      <h2><a href="/scenarios/supplements-returns-ready.html">Health Supplements And Small Bottles: Returns-ready package</a></h2>
+      <p>reducing carton cube for durable bottle orders without raising cap or label damage. Recommended model: Padded mailer with 69% utilization and $18,426 modeled annual savings.</p>
+      <a href="/scenarios/supplements-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Health Supplements And Small Bottles</strong>
+      <h2><a href="/scenarios/supplements-zone-8-dim.html">Health Supplements And Small Bottles: Long-zone DIM exposure</a></h2>
+      <p>reducing carton cube for durable bottle orders without raising cap or label damage. Recommended model: Padded mailer with 69% utilization and $16,029 modeled annual savings.</p>
+      <a href="/scenarios/supplements-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Pet Supply Refills</strong>
+      <h2><a href="/scenarios/pet-supplies-single-unit.html">Pet Supply Refills: Single-unit order</a></h2>
+      <p>separating heavy refill pouches from light accessories before package rules are changed. Recommended model: Poly mailer with 103% utilization and $64,997 modeled annual savings.</p>
+      <a href="/scenarios/pet-supplies-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Pet Supply Refills</strong>
+      <h2><a href="/scenarios/pet-supplies-two-pack.html">Pet Supply Refills: Two-pack repeat order</a></h2>
+      <p>separating heavy refill pouches from light accessories before package rules are changed. Recommended model: Padded mailer with 97% utilization and $34,628 modeled annual savings.</p>
+      <a href="/scenarios/pet-supplies-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Pet Supply Refills</strong>
+      <h2><a href="/scenarios/pet-supplies-high-volume.html">Pet Supply Refills: High-volume pick line</a></h2>
+      <p>separating heavy refill pouches from light accessories before package rules are changed. Recommended model: Poly mailer with 103% utilization and $169,314 modeled annual savings.</p>
+      <a href="/scenarios/pet-supplies-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Pet Supply Refills</strong>
+      <h2><a href="/scenarios/pet-supplies-fragility-check.html">Pet Supply Refills: Fragility check</a></h2>
+      <p>separating heavy refill pouches from light accessories before package rules are changed. Recommended model: Multi-depth carton with 52% utilization and $20,283 modeled annual savings.</p>
+      <a href="/scenarios/pet-supplies-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Pet Supply Refills</strong>
+      <h2><a href="/scenarios/pet-supplies-returns-ready.html">Pet Supply Refills: Returns-ready package</a></h2>
+      <p>separating heavy refill pouches from light accessories before package rules are changed. Recommended model: Poly mailer with 103% utilization and $54,996 modeled annual savings.</p>
+      <a href="/scenarios/pet-supplies-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Pet Supply Refills</strong>
+      <h2><a href="/scenarios/pet-supplies-zone-8-dim.html">Pet Supply Refills: Long-zone DIM exposure</a></h2>
+      <p>separating heavy refill pouches from light accessories before package rules are changed. Recommended model: Poly mailer with 103% utilization and $50,475 modeled annual savings.</p>
+      <a href="/scenarios/pet-supplies-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Craft And Hobby Kits</strong>
+      <h2><a href="/scenarios/craft-kits-single-unit.html">Craft And Hobby Kits: Single-unit order</a></h2>
+      <p>protecting mixed small components while trimming avoidable carton height. Recommended model: Poly mailer with 100% utilization and $49,081 modeled annual savings.</p>
+      <a href="/scenarios/craft-kits-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Craft And Hobby Kits</strong>
+      <h2><a href="/scenarios/craft-kits-two-pack.html">Craft And Hobby Kits: Two-pack repeat order</a></h2>
+      <p>protecting mixed small components while trimming avoidable carton height. Recommended model: Padded mailer with 95% utilization and $30,222 modeled annual savings.</p>
+      <a href="/scenarios/craft-kits-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Craft And Hobby Kits</strong>
+      <h2><a href="/scenarios/craft-kits-high-volume.html">Craft And Hobby Kits: High-volume pick line</a></h2>
+      <p>protecting mixed small components while trimming avoidable carton height. Recommended model: Poly mailer with 100% utilization and $129,178 modeled annual savings.</p>
+      <a href="/scenarios/craft-kits-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Craft And Hobby Kits</strong>
+      <h2><a href="/scenarios/craft-kits-fragility-check.html">Craft And Hobby Kits: Fragility check</a></h2>
+      <p>protecting mixed small components while trimming avoidable carton height. Recommended model: Multi-depth carton with 46% utilization and $16,362 modeled annual savings.</p>
+      <a href="/scenarios/craft-kits-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Craft And Hobby Kits</strong>
+      <h2><a href="/scenarios/craft-kits-returns-ready.html">Craft And Hobby Kits: Returns-ready package</a></h2>
+      <p>protecting mixed small components while trimming avoidable carton height. Recommended model: Poly mailer with 100% utilization and $41,941 modeled annual savings.</p>
+      <a href="/scenarios/craft-kits-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Craft And Hobby Kits</strong>
+      <h2><a href="/scenarios/craft-kits-zone-8-dim.html">Craft And Hobby Kits: Long-zone DIM exposure</a></h2>
+      <p>protecting mixed small components while trimming avoidable carton height. Recommended model: Poly mailer with 100% utilization and $40,253 modeled annual savings.</p>
+      <a href="/scenarios/craft-kits-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Automotive Accessories</strong>
+      <h2><a href="/scenarios/auto-accessories-single-unit.html">Automotive Accessories: Single-unit order</a></h2>
+      <p>screening dense or sharp accessories before switching away from corrugated protection. Recommended model: Multi-depth carton with 59% utilization and $65,882 modeled annual savings.</p>
+      <a href="/scenarios/auto-accessories-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Automotive Accessories</strong>
+      <h2><a href="/scenarios/auto-accessories-two-pack.html">Automotive Accessories: Two-pack repeat order</a></h2>
+      <p>screening dense or sharp accessories before switching away from corrugated protection. Recommended model: Multi-depth carton with 66% utilization and $33,062 modeled annual savings.</p>
+      <a href="/scenarios/auto-accessories-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Automotive Accessories</strong>
+      <h2><a href="/scenarios/auto-accessories-high-volume.html">Automotive Accessories: High-volume pick line</a></h2>
+      <p>screening dense or sharp accessories before switching away from corrugated protection. Recommended model: Multi-depth carton with 59% utilization and $171,766 modeled annual savings.</p>
+      <a href="/scenarios/auto-accessories-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Automotive Accessories</strong>
+      <h2><a href="/scenarios/auto-accessories-fragility-check.html">Automotive Accessories: Fragility check</a></h2>
+      <p>screening dense or sharp accessories before switching away from corrugated protection. Recommended model: Multi-depth carton with 59% utilization and $30,414 modeled annual savings.</p>
+      <a href="/scenarios/auto-accessories-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Automotive Accessories</strong>
+      <h2><a href="/scenarios/auto-accessories-returns-ready.html">Automotive Accessories: Returns-ready package</a></h2>
+      <p>screening dense or sharp accessories before switching away from corrugated protection. Recommended model: Multi-depth carton with 59% utilization and $55,762 modeled annual savings.</p>
+      <a href="/scenarios/auto-accessories-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Automotive Accessories</strong>
+      <h2><a href="/scenarios/auto-accessories-zone-8-dim.html">Automotive Accessories: Long-zone DIM exposure</a></h2>
+      <p>screening dense or sharp accessories before switching away from corrugated protection. Recommended model: Multi-depth carton with 59% utilization and $49,976 modeled annual savings.</p>
+      <a href="/scenarios/auto-accessories-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Toys And Tabletop Games</strong>
+      <h2><a href="/scenarios/toys-games-single-unit.html">Toys And Tabletop Games: Single-unit order</a></h2>
+      <p>protecting retail-box corners while avoiding oversized carton defaults. Recommended model: Multi-depth carton with 60% utilization and $50,102 modeled annual savings.</p>
+      <a href="/scenarios/toys-games-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Toys And Tabletop Games</strong>
+      <h2><a href="/scenarios/toys-games-two-pack.html">Toys And Tabletop Games: Two-pack repeat order</a></h2>
+      <p>protecting retail-box corners while avoiding oversized carton defaults. Recommended model: Multi-depth carton with 70% utilization and $23,018 modeled annual savings.</p>
+      <a href="/scenarios/toys-games-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Toys And Tabletop Games</strong>
+      <h2><a href="/scenarios/toys-games-high-volume.html">Toys And Tabletop Games: High-volume pick line</a></h2>
+      <p>protecting retail-box corners while avoiding oversized carton defaults. Recommended model: Multi-depth carton with 60% utilization and $131,830 modeled annual savings.</p>
+      <a href="/scenarios/toys-games-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Toys And Tabletop Games</strong>
+      <h2><a href="/scenarios/toys-games-fragility-check.html">Toys And Tabletop Games: Fragility check</a></h2>
+      <p>protecting retail-box corners while avoiding oversized carton defaults. Recommended model: Multi-depth carton with 60% utilization and $23,714 modeled annual savings.</p>
+      <a href="/scenarios/toys-games-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Toys And Tabletop Games</strong>
+      <h2><a href="/scenarios/toys-games-returns-ready.html">Toys And Tabletop Games: Returns-ready package</a></h2>
+      <p>protecting retail-box corners while avoiding oversized carton defaults. Recommended model: Multi-depth carton with 60% utilization and $42,793 modeled annual savings.</p>
+      <a href="/scenarios/toys-games-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Toys And Tabletop Games</strong>
+      <h2><a href="/scenarios/toys-games-zone-8-dim.html">Toys And Tabletop Games: Long-zone DIM exposure</a></h2>
+      <p>protecting retail-box corners while avoiding oversized carton defaults. Recommended model: Multi-depth carton with 60% utilization and $40,638 modeled annual savings.</p>
+      <a href="/scenarios/toys-games-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Jewelry And Small Gift Orders</strong>
+      <h2><a href="/scenarios/jewelry-gifts-single-unit.html">Jewelry And Small Gift Orders: Single-unit order</a></h2>
+      <p>reducing package cost while preserving theft resistance and presentation. Recommended model: Multi-depth carton with 39% utilization and $13,961 modeled annual savings.</p>
+      <a href="/scenarios/jewelry-gifts-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Jewelry And Small Gift Orders</strong>
+      <h2><a href="/scenarios/jewelry-gifts-two-pack.html">Jewelry And Small Gift Orders: Two-pack repeat order</a></h2>
+      <p>reducing package cost while preserving theft resistance and presentation. Recommended model: Multi-depth carton with 49% utilization and $8,501 modeled annual savings.</p>
+      <a href="/scenarios/jewelry-gifts-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Jewelry And Small Gift Orders</strong>
+      <h2><a href="/scenarios/jewelry-gifts-high-volume.html">Jewelry And Small Gift Orders: High-volume pick line</a></h2>
+      <p>reducing package cost while preserving theft resistance and presentation. Recommended model: Multi-depth carton with 39% utilization and $40,670 modeled annual savings.</p>
+      <a href="/scenarios/jewelry-gifts-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Jewelry And Small Gift Orders</strong>
+      <h2><a href="/scenarios/jewelry-gifts-fragility-check.html">Jewelry And Small Gift Orders: Fragility check</a></h2>
+      <p>reducing package cost while preserving theft resistance and presentation. Recommended model: Multi-depth carton with 39% utilization and $7,462 modeled annual savings.</p>
+      <a href="/scenarios/jewelry-gifts-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Jewelry And Small Gift Orders</strong>
+      <h2><a href="/scenarios/jewelry-gifts-returns-ready.html">Jewelry And Small Gift Orders: Returns-ready package</a></h2>
+      <p>reducing package cost while preserving theft resistance and presentation. Recommended model: Multi-depth carton with 39% utilization and $13,145 modeled annual savings.</p>
+      <a href="/scenarios/jewelry-gifts-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Jewelry And Small Gift Orders</strong>
+      <h2><a href="/scenarios/jewelry-gifts-zone-8-dim.html">Jewelry And Small Gift Orders: Long-zone DIM exposure</a></h2>
+      <p>reducing package cost while preserving theft resistance and presentation. Recommended model: Multi-depth carton with 39% utilization and $11,284 modeled annual savings.</p>
+      <a href="/scenarios/jewelry-gifts-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Office Supply Packs</strong>
+      <h2><a href="/scenarios/office-supplies-single-unit.html">Office Supply Packs: Single-unit order</a></h2>
+      <p>finding stable package rules for mixed stationery and replenishment packs. Recommended model: Padded mailer with 84% utilization and $50,910 modeled annual savings.</p>
+      <a href="/scenarios/office-supplies-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Office Supply Packs</strong>
+      <h2><a href="/scenarios/office-supplies-two-pack.html">Office Supply Packs: Two-pack repeat order</a></h2>
+      <p>finding stable package rules for mixed stationery and replenishment packs. Recommended model: Padded mailer with 107% utilization and $32,086 modeled annual savings.</p>
+      <a href="/scenarios/office-supplies-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Office Supply Packs</strong>
+      <h2><a href="/scenarios/office-supplies-high-volume.html">Office Supply Packs: High-volume pick line</a></h2>
+      <p>finding stable package rules for mixed stationery and replenishment packs. Recommended model: Padded mailer with 84% utilization and $133,582 modeled annual savings.</p>
+      <a href="/scenarios/office-supplies-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Office Supply Packs</strong>
+      <h2><a href="/scenarios/office-supplies-fragility-check.html">Office Supply Packs: Fragility check</a></h2>
+      <p>finding stable package rules for mixed stationery and replenishment packs. Recommended model: Multi-depth carton with 47% utilization and $17,373 modeled annual savings.</p>
+      <a href="/scenarios/office-supplies-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Office Supply Packs</strong>
+      <h2><a href="/scenarios/office-supplies-returns-ready.html">Office Supply Packs: Returns-ready package</a></h2>
+      <p>finding stable package rules for mixed stationery and replenishment packs. Recommended model: Padded mailer with 84% utilization and $43,404 modeled annual savings.</p>
+      <a href="/scenarios/office-supplies-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Office Supply Packs</strong>
+      <h2><a href="/scenarios/office-supplies-zone-8-dim.html">Office Supply Packs: Long-zone DIM exposure</a></h2>
+      <p>finding stable package rules for mixed stationery and replenishment packs. Recommended model: Padded mailer with 84% utilization and $44,428 modeled annual savings.</p>
+      <a href="/scenarios/office-supplies-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Non-Regulated Medical Supplies</strong>
+      <h2><a href="/scenarios/medical-supplies-single-unit.html">Non-Regulated Medical Supplies: Single-unit order</a></h2>
+      <p>protecting sterile-looking presentation without treating every item as fragile. Recommended model: Poly mailer with 96% utilization and $43,545 modeled annual savings.</p>
+      <a href="/scenarios/medical-supplies-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Non-Regulated Medical Supplies</strong>
+      <h2><a href="/scenarios/medical-supplies-two-pack.html">Non-Regulated Medical Supplies: Two-pack repeat order</a></h2>
+      <p>protecting sterile-looking presentation without treating every item as fragile. Recommended model: Padded mailer with 91% utilization and $25,399 modeled annual savings.</p>
+      <a href="/scenarios/medical-supplies-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Non-Regulated Medical Supplies</strong>
+      <h2><a href="/scenarios/medical-supplies-high-volume.html">Non-Regulated Medical Supplies: High-volume pick line</a></h2>
+      <p>protecting sterile-looking presentation without treating every item as fragile. Recommended model: Poly mailer with 96% utilization and $115,337 modeled annual savings.</p>
+      <a href="/scenarios/medical-supplies-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Non-Regulated Medical Supplies</strong>
+      <h2><a href="/scenarios/medical-supplies-fragility-check.html">Non-Regulated Medical Supplies: Fragility check</a></h2>
+      <p>protecting sterile-looking presentation without treating every item as fragile. Recommended model: Multi-depth carton with 46% utilization and $14,359 modeled annual savings.</p>
+      <a href="/scenarios/medical-supplies-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Non-Regulated Medical Supplies</strong>
+      <h2><a href="/scenarios/medical-supplies-returns-ready.html">Non-Regulated Medical Supplies: Returns-ready package</a></h2>
+      <p>protecting sterile-looking presentation without treating every item as fragile. Recommended model: Poly mailer with 96% utilization and $37,422 modeled annual savings.</p>
+      <a href="/scenarios/medical-supplies-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Non-Regulated Medical Supplies</strong>
+      <h2><a href="/scenarios/medical-supplies-zone-8-dim.html">Non-Regulated Medical Supplies: Long-zone DIM exposure</a></h2>
+      <p>protecting sterile-looking presentation without treating every item as fragile. Recommended model: Poly mailer with 96% utilization and $33,401 modeled annual savings.</p>
+      <a href="/scenarios/medical-supplies-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Sports And Outdoor Soft Goods</strong>
+      <h2><a href="/scenarios/sports-outdoor-single-unit.html">Sports And Outdoor Soft Goods: Single-unit order</a></h2>
+      <p>reducing cube on flexible gear while protecting straps, buckles, and branded presentation. Recommended model: Poly mailer with 92% utilization and $112,441 modeled annual savings.</p>
+      <a href="/scenarios/sports-outdoor-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Sports And Outdoor Soft Goods</strong>
+      <h2><a href="/scenarios/sports-outdoor-two-pack.html">Sports And Outdoor Soft Goods: Two-pack repeat order</a></h2>
+      <p>reducing cube on flexible gear while protecting straps, buckles, and branded presentation. Recommended model: Multi-depth carton with 74% utilization and $53,210 modeled annual savings.</p>
+      <a href="/scenarios/sports-outdoor-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Sports And Outdoor Soft Goods</strong>
+      <h2><a href="/scenarios/sports-outdoor-high-volume.html">Sports And Outdoor Soft Goods: High-volume pick line</a></h2>
+      <p>reducing cube on flexible gear while protecting straps, buckles, and branded presentation. Recommended model: Poly mailer with 92% utilization and $289,245 modeled annual savings.</p>
+      <a href="/scenarios/sports-outdoor-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Sports And Outdoor Soft Goods</strong>
+      <h2><a href="/scenarios/sports-outdoor-fragility-check.html">Sports And Outdoor Soft Goods: Fragility check</a></h2>
+      <p>reducing cube on flexible gear while protecting straps, buckles, and branded presentation. Recommended model: Multi-depth carton with 45% utilization and $36,643 modeled annual savings.</p>
+      <a href="/scenarios/sports-outdoor-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Sports And Outdoor Soft Goods</strong>
+      <h2><a href="/scenarios/sports-outdoor-returns-ready.html">Sports And Outdoor Soft Goods: Returns-ready package</a></h2>
+      <p>reducing cube on flexible gear while protecting straps, buckles, and branded presentation. Recommended model: Poly mailer with 92% utilization and $93,963 modeled annual savings.</p>
+      <a href="/scenarios/sports-outdoor-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Sports And Outdoor Soft Goods</strong>
+      <h2><a href="/scenarios/sports-outdoor-zone-8-dim.html">Sports And Outdoor Soft Goods: Long-zone DIM exposure</a></h2>
+      <p>reducing cube on flexible gear while protecting straps, buckles, and branded presentation. Recommended model: Poly mailer with 92% utilization and $92,631 modeled annual savings.</p>
+      <a href="/scenarios/sports-outdoor-zone-8-dim.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Dry Food And Pantry Multipacks</strong>
+      <h2><a href="/scenarios/food-dry-goods-single-unit.html">Dry Food And Pantry Multipacks: Single-unit order</a></h2>
+      <p>reducing void while protecting crush-prone retail cartons and pouch seals. Recommended model: Multi-depth carton with 51% utilization and $52,428 modeled annual savings.</p>
+      <a href="/scenarios/food-dry-goods-single-unit.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Dry Food And Pantry Multipacks</strong>
+      <h2><a href="/scenarios/food-dry-goods-two-pack.html">Dry Food And Pantry Multipacks: Two-pack repeat order</a></h2>
+      <p>reducing void while protecting crush-prone retail cartons and pouch seals. Recommended model: Multi-depth carton with 68% utilization and $29,263 modeled annual savings.</p>
+      <a href="/scenarios/food-dry-goods-two-pack.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Dry Food And Pantry Multipacks</strong>
+      <h2><a href="/scenarios/food-dry-goods-high-volume.html">Dry Food And Pantry Multipacks: High-volume pick line</a></h2>
+      <p>reducing void while protecting crush-prone retail cartons and pouch seals. Recommended model: Multi-depth carton with 51% utilization and $137,707 modeled annual savings.</p>
+      <a href="/scenarios/food-dry-goods-high-volume.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Dry Food And Pantry Multipacks</strong>
+      <h2><a href="/scenarios/food-dry-goods-fragility-check.html">Dry Food And Pantry Multipacks: Fragility check</a></h2>
+      <p>reducing void while protecting crush-prone retail cartons and pouch seals. Recommended model: Multi-depth carton with 51% utilization and $24,463 modeled annual savings.</p>
+      <a href="/scenarios/food-dry-goods-fragility-check.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Dry Food And Pantry Multipacks</strong>
+      <h2><a href="/scenarios/food-dry-goods-returns-ready.html">Dry Food And Pantry Multipacks: Returns-ready package</a></h2>
+      <p>reducing void while protecting crush-prone retail cartons and pouch seals. Recommended model: Multi-depth carton with 51% utilization and $44,703 modeled annual savings.</p>
+      <a href="/scenarios/food-dry-goods-returns-ready.html">Open scenario</a>
+    </article>
+<article class="resource-card scenario-card">
+      <strong>Dry Food And Pantry Multipacks</strong>
+      <h2><a href="/scenarios/food-dry-goods-zone-8-dim.html">Dry Food And Pantry Multipacks: Long-zone DIM exposure</a></h2>
+      <p>reducing void while protecting crush-prone retail cartons and pouch seals. Recommended model: Multi-depth carton with 51% utilization and $40,078 modeled annual savings.</p>
+      <a href="/scenarios/food-dry-goods-zone-8-dim.html">Open scenario</a>
+    </article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Packrift Flex Packaging Fit Lab</span><a href="https://packrift.com/">packrift.com</a></div></footer>
+</body>
+</html>

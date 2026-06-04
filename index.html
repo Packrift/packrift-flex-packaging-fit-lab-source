@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift Flex Packaging Fit Lab</title>
+  <meta name="description" content="A browser-only Packrift utility for comparing carton, padded mailer, rigid mailer, and flexible packaging economics with DIM-weight and labor assumptions.">
+  <link rel="canonical" href="https://packrift-flex-packaging-fit-lab.vercel.app/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Packrift Flex Packaging Fit Lab",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any modern browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Packrift",
+      "url": "https://packrift.com/"
+    },
+    "url": "https://packrift-flex-packaging-fit-lab.vercel.app/",
+    "isAccessibleForFree": true
+  }
+  </script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://packrift.com/" aria-label="Packrift home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Packrift</span>
+      </a>
+      <nav class="site-nav" aria-label="Fit Lab resources">
+        <a href="/">Lab</a>
+        <a href="/scenario-library.html">Scenarios</a>
+        <a href="/methods.html">Methods</a>
+        <a href="/procurement-notes.html">Procurement Notes</a>
+      </nav>
+      <nav class="header-actions" aria-label="Utility actions">
+        <button class="ghost-button" type="button" id="copyResult">Copy result</button>
+        <button class="ghost-button" type="button" id="shareResult">Share URL</button>
+        <button class="ghost-button" type="button" id="downloadCsv">Export CSV</button>
+        <button class="primary-button" type="button" id="printReport">Print</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap app-shell">
+    <section class="intro-panel" aria-labelledby="pageTitle">
+      <div>
+        <p class="eyebrow">Browser-only packaging optimization utility</p>
+        <h1 id="pageTitle">Flex Packaging Fit Lab</h1>
+        <p class="intro-copy">Compare the current package against flexible mailers, padded mailers, rigid mailers, cartons, and multi-depth cartons. The lab estimates utilization, dimensional weight, labor, material cost, damage reserve, and annual savings without sending data anywhere.</p>
+      </div>
+      <div class="scenario-panel" aria-label="Load sample scenarios">
+        <span class="scenario-label">Try a scenario</span>
+        <div class="scenario-buttons">
+          <button type="button" class="chip-button" data-scenario="softGoods">Soft goods</button>
+          <button type="button" class="chip-button" data-scenario="fragileParts">Fragile parts</button>
+          <button type="button" class="chip-button" data-scenario="bulkCartons">Bulk cartons</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <aside class="controls-panel" aria-label="Packaging assumptions">
+        <section class="control-group">
+          <div class="group-heading">
+            <h2>Item And Order</h2>
+            <span>Dimensions in inches, weight in pounds</span>
+          </div>
+          <div class="field-grid three">
+            <label>Item length
+              <input id="itemLength" type="number" min="0.1" step="0.1" value="12">
+            </label>
+            <label>Item width
+              <input id="itemWidth" type="number" min="0.1" step="0.1" value="9">
+            </label>
+            <label>Item height
+              <input id="itemHeight" type="number" min="0.1" step="0.1" value="2">
+            </label>
+          </div>
+          <div class="field-grid two">
+            <label>Item weight
+              <input id="itemWeight" type="number" min="0.01" step="0.01" value="1.25">
+            </label>
+            <label>Units per order
+              <input id="orderQty" type="number" min="1" step="1" value="1">
+            </label>
+          </div>
+          <div class="field-grid two">
+            <label>Product behavior
+              <select id="productBehavior">
+                <option value="flexible">Flexible or compressible</option>
+                <option value="semi">Semi-rigid</option>
+                <option value="rigid">Rigid</option>
+              </select>
+            </label>
+            <label>Damage sensitivity
+              <select id="damageSensitivity">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+              </select>
+            </label>
+          </div>
+          <label class="range-label">Stacking efficiency <strong><span id="stackingEfficiencyValue">82</span>%</strong>
+            <input id="stackingEfficiency" type="range" min="45" max="100" step="1" value="82">
+          </label>
+        </section>
+
+        <section class="control-group">
+          <div class="group-heading">
+            <h2>Current Package</h2>
+            <span>Used as the baseline cost and void comparison</span>
+          </div>
+          <label>Current package type
+            <select id="currentType">
+              <option value="carton" selected>Corrugated carton</option>
+              <option value="multiDepth">Multi-depth carton</option>
+              <option value="polyMailer">Poly mailer</option>
+              <option value="paddedMailer">Padded mailer</option>
+              <option value="rigidMailer">Rigid mailer</option>
+            </select>
+          </label>
+          <div class="field-grid three">
+            <label>Outer length
+              <input id="currentLength" type="number" min="0.1" step="0.1" value="16">
+            </label>
+            <label>Outer width
+              <input id="currentWidth" type="number" min="0.1" step="0.1" value="12">
+            </label>
+            <label>Outer height
+              <input id="currentHeight" type="number" min="0.1" step="0.1" value="6">
+            </label>
+          </div>
+          <div class="field-grid two">
+            <label>Package tare
+              <input id="currentTare" type="number" min="0" step="0.01" value="0.42">
+            </label>
+            <label>Material cost
+              <input id="currentMaterial" type="number" min="0" step="0.01" value="0.92">
+            </label>
+          </div>
+          <div class="field-grid two">
+            <label>Void fill cost
+              <input id="currentVoidCost" type="number" min="0" step="0.01" value="0.18">
+            </label>
+            <label>Pack time seconds
+              <input id="currentPackSeconds" type="number" min="1" step="1" value="74">
+            </label>
+          </div>
+        </section>
+
+        <section class="control-group">
+          <div class="group-heading">
+            <h2>Cost Assumptions</h2>
+            <span>Use landed averages, not perfect carrier invoices</span>
+          </div>
+          <div class="field-grid two">
+            <label>Monthly orders
+              <input id="monthlyOrders" type="number" min="1" step="1" value="900">
+            </label>
+            <label>DIM divisor
+              <input id="dimDivisor" type="number" min="1" step="1" value="139">
+            </label>
+          </div>
+          <div class="field-grid two">
+            <label>Cost per billable lb
+              <input id="ratePerLb" type="number" min="0" step="0.01" value="0.74">
+            </label>
+            <label>Labor rate per hour
+              <input id="laborRate" type="number" min="0" step="0.25" value="19">
+            </label>
+          </div>
+          <div class="field-grid two">
+            <label>Current damage rate %
+              <input id="currentDamageRate" type="number" min="0" max="100" step="0.1" value="1.4">
+            </label>
+            <label>Damage cost per order
+              <input id="damageCost" type="number" min="0" step="0.5" value="28">
+            </label>
+          </div>
+        </section>
+      </aside>
+
+      <section class="results-panel" aria-live="polite">
+        <div class="result-topline">
+          <div>
+            <p class="eyebrow">Recommendation</p>
+            <h2 id="recommendationTitle">Calculating package fit</h2>
+            <p id="recommendationSummary">Enter package assumptions to calculate fit and cost.</p>
+          </div>
+          <div class="recommendation-badge" id="recommendationBadge">Fit lab</div>
+        </div>
+
+        <div class="metric-grid" aria-label="Calculated metrics">
+          <article class="metric-card">
+            <span>Annual impact</span>
+            <strong id="annualSavings">$0</strong>
+            <small id="annualSavingsNote">Compared with current package</small>
+          </article>
+          <article class="metric-card">
+            <span>Cost per order</span>
+            <strong id="costPerOrder">$0</strong>
+            <small id="costPerOrderNote">Recommended package</small>
+          </article>
+          <article class="metric-card">
+            <span>Utilization</span>
+            <strong id="utilizationMetric">0%</strong>
+            <small id="utilizationNote">Recommended internal volume use</small>
+          </article>
+          <article class="metric-card">
+            <span>Billable weight</span>
+            <strong id="billableWeight">0 lb</strong>
+            <small id="billableWeightNote">Actual vs DIM comparison</small>
+          </article>
+        </div>
+
+        <div class="visual-grid">
+          <article class="chart-card">
+            <div class="card-heading">
+              <h3>Annual Cost Stack</h3>
+              <span>Shipping, material, labor, damage</span>
+            </div>
+            <canvas id="costChart" width="680" height="320" aria-label="Annual cost comparison chart"></canvas>
+          </article>
+          <article class="chart-card">
+            <div class="card-heading">
+              <h3>DIM Exposure</h3>
+              <span>Actual, DIM, and billable pounds</span>
+            </div>
+            <canvas id="dimChart" width="680" height="320" aria-label="Dimensional weight comparison chart"></canvas>
+          </article>
+        </div>
+
+        <article class="chart-card">
+          <div class="card-heading">
+            <h3>Package Footprint</h3>
+            <span>Relative volume and occupied-space view</span>
+          </div>
+          <canvas id="fitChart" width="1120" height="300" aria-label="Package utilization chart"></canvas>
+        </article>
+
+        <div class="details-grid">
+          <article class="detail-card">
+            <h3>Recommended Spec</h3>
+            <dl class="spec-list">
+              <div><dt>Package type</dt><dd id="specType">-</dd></div>
+              <div><dt>Outer size</dt><dd id="specSize">-</dd></div>
+              <div><dt>Tare</dt><dd id="specTare">-</dd></div>
+              <div><dt>Material</dt><dd id="specMaterial">-</dd></div>
+              <div><dt>Pack time</dt><dd id="specLabor">-</dd></div>
+            </dl>
+          </article>
+          <article class="detail-card">
+            <h3>Why This Wins</h3>
+            <ul id="reasonList" class="reason-list"></ul>
+          </article>
+        </div>
+
+        <article class="table-card">
+          <div class="card-heading">
+            <h3>Candidate Comparison</h3>
+            <span>Sorted by modeled cost per order</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Package</th>
+                  <th>Size</th>
+                  <th>Utilization</th>
+                  <th>Billable lb</th>
+                  <th>Cost/order</th>
+                  <th>Annual impact</th>
+                  <th>Fit status</th>
+                </tr>
+              </thead>
+              <tbody id="candidateTable"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="method-card">
+          <h3>Calculation Notes</h3>
+          <div class="method-grid">
+            <p><strong>DIM weight</strong> = package cubic inches / DIM divisor. Billable weight uses the higher of actual ship weight and DIM weight.</p>
+            <p><strong>Utilization</strong> compares modeled occupied product volume to package cubic volume. Very high utilization can increase pack risk for fragile items.</p>
+            <p><strong>Annual impact</strong> = current package cost minus recommended package cost, multiplied by monthly orders and 12 months.</p>
+          </div>
+        </article>
+
+        <p class="status-line" id="statusLine" role="status"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Packrift Flex Packaging Fit Lab. Static browser utility. No login, no secrets, no submitted forms.</span>
+      <a href="https://packrift.com/">Packrift.com</a>
+    </div>
+  </footer>
+</body>
+</html>

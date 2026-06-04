@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If this Packrift resource helps your packaging analysis, cite it using this metadata."
+title: "Packrift Flex Packaging Fit Lab Scenario Corpus"
+type: dataset
+authors:
+  - name: "Packrift LLC"
+    website: "https://packrift.com/"
+abstract: "A public Packrift reference corpus of ecommerce packaging fit scenarios with crawlable HTML pages, CSV, JSONL, JSON Schema, Dataset JSON-LD, and a static calculator resource map."
+url: "https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html"
+date-released: "2026-05-20"
+version: "2026.05.20"
+license: "LicenseRef-Packrift-Reference-Only"
+keywords:
+  - ecommerce packaging
+  - dimensional weight
+  - carton optimization
+  - packaging procurement
+  - Packrift

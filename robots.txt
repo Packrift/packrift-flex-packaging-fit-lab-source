@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://packrift-flex-packaging-fit-lab.vercel.app/sitemap.xml
+
+# Agent-readable scenario index: https://packrift-flex-packaging-fit-lab.vercel.app/llms.txt
+# Standard OpenAPI alias: https://packrift-flex-packaging-fit-lab.vercel.app/openapi.json
+# Well-known OpenAPI alias: https://packrift-flex-packaging-fit-lab.vercel.app/.well-known/openapi.json
+# Plugin manifest: https://packrift-flex-packaging-fit-lab.vercel.app/.well-known/ai-plugin.json
+# Machine-readable scenario data: https://packrift-flex-packaging-fit-lab.vercel.app/ai/scenario-index.json
+# Resource map: https://packrift-flex-packaging-fit-lab.vercel.app/ai/resource-map.json
+# Dataset metadata: https://packrift-flex-packaging-fit-lab.vercel.app/ai/dataset.jsonld
+# Static API description: https://packrift-flex-packaging-fit-lab.vercel.app/ai/openapi.json
+# Downloadable corpus: https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-index.csv
+# Field dictionary: https://packrift-flex-packaging-fit-lab.vercel.app/data/field-dictionary.csv
+# JSON Schema: https://packrift-flex-packaging-fit-lab.vercel.app/data/scenario-schema.json
+# Checksums: https://packrift-flex-packaging-fit-lab.vercel.app/data/CHECKSUMS.sha256
+# Citation metadata: https://packrift-flex-packaging-fit-lab.vercel.app/CITATION.cff

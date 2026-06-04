@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Packrift Flex Packaging Fit Lab",
+  "name_for_model": "packrift_flex_packaging_fit_lab",
+  "description_for_human": "Compare ecommerce carton, padded mailer, rigid mailer, and flexible packaging scenarios using public Packrift fit-screening data.",
+  "description_for_model": "Use this public Packrift resource to inspect deterministic packaging fit scenarios, scenario records, schema, checksums, and source links. The files are public read-only resources and do not place orders or provide carrier invoice guarantees.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-flex-packaging-fit-lab.vercel.app/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://packrift-flex-packaging-fit-lab.vercel.app/favicon.svg",
+  "legal_info_url": "https://packrift-flex-packaging-fit-lab.vercel.app/methods.html"
+}

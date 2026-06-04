@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apparel And Soft Goods: Two-pack repeat order | Packrift Flex Fit Lab</title>
+  <meta name="description" content="Packaging fit scenario for apparel ecommerce teams: testing whether a carton is still needed for foldable goods. Includes Packrift calculator assumptions, recommendation, pilot notes, and procurement guardrails.">
+  <link rel="canonical" href="https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-two-pack.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Apparel And Soft Goods: Two-pack repeat order","description":"Packrift packaging fit scenario for apparel ecommerce teams: testing whether a carton is still needed for foldable goods.","url":"https://packrift-flex-packaging-fit-lab.vercel.app/scenarios/apparel-two-pack.html","dateModified":"2026-05-20","isPartOf":{"@type":"WebSite","name":"Packrift Flex Packaging Fit Lab","url":"https://packrift-flex-packaging-fit-lab.vercel.app"},"publisher":{"@type":"Organization","name":"Packrift","url":"https://packrift.com/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Fit Lab","item":"https://packrift-flex-packaging-fit-lab.vercel.app/"},{"@type":"ListItem","position":2,"name":"Scenarios","item":"https://packrift-flex-packaging-fit-lab.vercel.app/scenario-library.html"},{"@type":"ListItem","position":3,"name":"Apparel And Soft Goods: Two-pack repeat order"}]}]</script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://packrift.com/" aria-label="Packrift home"><span class="brand-mark" aria-hidden="true">P</span><span>Packrift</span></a>
+      <nav class="site-nav" aria-label="Fit Lab resources">
+        <a href="/">Lab</a>
+        <a href="/scenario-library.html">Scenarios</a>
+        <a href="/methods.html">Methods</a>
+        <a href="/procurement-notes.html">Procurement Notes</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap resource-shell scenario-page">
+    <section class="resource-hero">
+      <p class="eyebrow">Packrift scenario model</p>
+      <h1>Apparel And Soft Goods: Two-pack repeat order</h1>
+      <p>Foldable goods often look overboxed because the carton was selected for peak assortment coverage, not the order segment being shipped. This repeat quantity band model uses 640 monthly orders and a DIM divisor of 139 to compare the current Corrugated carton against smaller protective formats.</p>
+      <div class="scenario-actions">
+        <a class="primary-button link-button" href="https://packrift-flex-packaging-fit-lab.vercel.app/?itemLength=13&itemWidth=10&itemHeight=2.46&itemWeight=1.1&orderQty=2&productBehavior=flexible&damageSensitivity=low&stackingEfficiency=86&currentType=carton&currentLength=16&currentWidth=12&currentHeight=6.9&currentTare=0.42&currentMaterial=0.92&currentVoidCost=0.22&currentPackSeconds=80&monthlyOrders=640&dimDivisor=139&ratePerLb=0.72&laborRate=19&currentDamageRate=1.05&damageCost=24">Open this model in the calculator</a>
+        <a class="ghost-button link-button" href="/scenario-library.html">All scenarios</a>
+      </div>
+    </section>
+
+    <section class="scenario-result-grid">
+      <article class="metric-card">
+        <span>Recommended path</span>
+        <strong>Multi-depth carton</strong>
+        <small>Best carton option for variable order depth</small>
+      </article>
+      <article class="metric-card">
+        <span>Annual impact</span>
+        <strong>$26,627</strong>
+        <small>Modeled savings versus current</small>
+      </article>
+      <article class="metric-card">
+        <span>Billable weight</span>
+        <strong>5.29 lb</strong>
+        <small>Current: 9.53 lb</small>
+      </article>
+      <article class="metric-card">
+        <span>Utilization</span>
+        <strong>69%</strong>
+        <small>Current: 38%</small>
+      </article>
+    </section>
+
+    <section class="scenario-content-grid">
+      <article class="resource-card scenario-wide">
+        <strong>Decision read</strong>
+        <h2>What this scenario is testing</h2>
+        <p>This version tests whether the second unit still nests efficiently or pushes the order back into carton territory. The model starts with an item profile of 13 x 10 x 2.46 in, 1.1 lb per unit, and 2 units per order. The current package is 16 x 12 x 6.9 in with 80 seconds of pack time.</p>
+        <p>Packrift treats the result as a screening recommendation. It is strong enough to prioritize a pilot, not strong enough to replace invoice analysis, damage tracking, or warehouse observation.</p>
+      </article>
+      <article class="resource-card">
+        <strong>Procurement rule</strong>
+        <h2>Candidate rule</h2>
+        <p>Route low-fragility single-line apparel orders to mailers only when the folded footprint stays stable and the return process still works.</p>
+      </article>
+      <article class="resource-card">
+        <strong>Cost model</strong>
+        <h2>Assumptions used</h2>
+        <ul>
+          <li>$0.72 per billable pound.</li>
+          <li>$19.00 per warehouse labor hour.</li>
+          <li>1.05% current damage rate.</li>
+          <li>$24.00 expected replacement or support cost.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="resource-grid" aria-label="Pilot guardrails">
+      <article class="resource-card">
+        <strong>Watch list</strong>
+        <h2>Risk checks</h2>
+        <ul><li>return reuse</li><li>weather exposure</li><li>folding variability</li><li>barcode placement on soft packages</li></ul>
+      </article>
+      <article class="resource-card">
+        <strong>Pilot plan</strong>
+        <h2>How to test it</h2>
+        <ul><li>Tag orders with exactly two units.</li><li>Record whether the second unit changes dunnage or fold behavior.</li><li>Keep the rule separate from single-unit orders until variance is measured.</li></ul>
+      </article>
+      <article class="resource-card">
+        <strong>Related pages</strong>
+        <h2>Same segment</h2>
+        <ul><li><a href="/scenarios/apparel-single-unit.html">Apparel And Soft Goods: Single-unit order</a></li><li><a href="/scenarios/apparel-high-volume.html">Apparel And Soft Goods: High-volume pick line</a></li><li><a href="/scenarios/apparel-fragility-check.html">Apparel And Soft Goods: Fragility check</a></li></ul>
+      </article>
+    </section>
+
+    <section class="table-card scenario-table">
+      <div class="card-heading">
+        <h2>Package Candidate Comparison</h2>
+        <span>Generated from the same Packrift Flex Fit assumptions</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Package</th><th>Size</th><th>Utilization</th><th>Billable weight</th><th>Cost/order</th><th>Annual impact</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Corrugated carton baseline</td><td>16 x 12 x 6.9 in</td><td>38%</td><td>9.53 lb</td><td>$8.68</td><td>$0</td><td>Baseline</td></tr><tr class="recommended-row"><td>Multi-depth carton</td><td>14.5 x 11.5 x 4.41 in</td><td>69%</td><td>5.29 lb</td><td>$5.21</td><td>$26,627</td><td>Best carton option for variable order depth</td></tr><tr><td>Corrugated carton</td><td>15 x 12 x 5.16 in</td><td>54%</td><td>6.68 lb</td><td>$6.20</td><td>$19,057</td><td>General-purpose safe fit</td></tr><tr><td>Cut down current carton</td><td>16 x 12 x 4.66 in</td><td>57%</td><td>6.44 lb</td><td>$6.32</td><td>$18,115</td><td>Operational fix using current carton family</td></tr><tr><td>Poly mailer</td><td>15.25 x 12 x 1.9 in</td><td>145%</td><td>2.5 lb</td><td>$2.42</td><td>$48,031</td><td>does not fit modeled occupied volume</td></tr><tr><td>Padded mailer</td><td>15.5 x 12.25 x 2.42 in</td><td>110%</td><td>3.31 lb</td><td>$3.24</td><td>$41,785</td><td>does not fit modeled occupied volume, DIM penalty</td></tr><tr><td>Rigid mailer</td><td>14.5 x 11.25 x 3.91 in</td><td>79%</td><td>4.59 lb</td><td>$4.26</td><td>$33,924</td><td>DIM penalty, not recommended for this item profile</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Packrift Flex Packaging Fit Lab</span><a href="https://packrift.com/">packrift.com</a></div></footer>
+</body>
+</html>
