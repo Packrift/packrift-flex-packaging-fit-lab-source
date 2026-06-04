@@ -1,6 +1,6 @@
 # Source Package Validation
 
-Checked at: 2026-06-04 10:06 UTC
+Checked at: 2026-06-04 10:08 UTC
 
 Live target:
 
@@ -16,7 +16,8 @@ Pass.
 
 ## Checks
 
-- Included files: 137 before README and this validation note.
+- Included files: 140.
+- Root checksum entries: 138.
 - Sitemap URLs: 131.
 - Missing sitemap files: 0.
 - HTML files: 112.

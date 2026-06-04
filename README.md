@@ -6,7 +6,7 @@ Live site:
 
 https://packrift-flex-packaging-fit-lab.vercel.app/
 
-Planned source repository:
+Source repository:
 
 https://github.com/Packrift/packrift-flex-packaging-fit-lab-source
 
@@ -30,7 +30,7 @@ Validation artifact:
 
 `SOURCE_PACKAGE_VALIDATION.md`
 
-Evidence from 2026-06-04 10:06 UTC:
+Evidence from final package validation on 2026-06-04 10:08 UTC:
 
 - 131 sitemap URLs mapped to included local files.
 - 12 JSON or JSON-LD files parsed successfully.
